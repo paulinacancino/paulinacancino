@@ -24,10 +24,3 @@ ideas into things people can actually use, from interactive apps to data project
 <div align="center">
 <img src="https://skillicons.dev/icons?i=cpp,python,js,cs,html,css,react,threejs,nodejs,flask,sklearn,sqlite,mysql,unity,blender,git,github,linux&perline=9" alt="Tech stack" />
 </div>
-
-## ✦ GitHub activity
-
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=paulinacancino&bg_color=10192D&color=F1EEFF&line=B7A6E8&point=DCA4B6&area=true&hide_border=true" alt="Activity graph" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=paulinacancino&theme=tokyonight" alt="Top languages" />
-</div>
