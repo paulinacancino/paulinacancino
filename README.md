@@ -25,14 +25,6 @@ ideas into things people can actually use, from interactive apps to data project
 <img src="https://skillicons.dev/icons?i=cpp,python,js,cs,html,css,react,threejs,nodejs,flask,sklearn,sqlite,mysql,unity,blender,git,github,linux&perline=9" alt="Tech stack" />
 </div>
 
-## ✦ Featured projects
-
-| 🏢 The Office | 🧠 Digital Risk Prediction | ✅ To-Do List |
-|:--|:--|:--|
-| 3D virtual office where AI agents work, meet and chat in real time | Web app that classifies digital risk from social media habits | Task manager with priorities and due dates, built as a team |
-| `React` `Three.js` `Node.js` `SQLite` | `Python` `Flask` `scikit-learn` | `C++` `MySQL` |
-| Coming soon | [View repo →](https://github.com/Paucancino/machine-learning) | [View repo →](https://github.com/Chavalinas/To-Do-List) |
-
 ## ✦ GitHub activity
 
 <div align="center">
